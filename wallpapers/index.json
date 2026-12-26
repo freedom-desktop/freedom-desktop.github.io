@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "updated": "2026-12-27",
+  "notice": "壁纸来源于互联网，版权归原作者所有，仅供个人学习交流、非商业使用；如涉及侵权，请联系作者（抖音：lhcwt），核实后立即删除。",
+  "wallpapers": [
+    {
+      "id": "catgirl",
+      "title": "猫耳",
+      "category": "精选",
+      "thumb": "thumbs/catgirl.jpg",
+      "url": "wall_catgirl.jpg",
+      "width": 2048,
+      "height": 1152,
+      "size": 227210
+    },
+    {
+      "id": "y2027",
+      "title": "2027气球",
+      "category": "精选",
+      "thumb": "thumbs/y2027.jpg",
+      "url": "wall_2027.webp",
+      "width": 3840,
+      "height": 2401,
+      "size": 196346
+    },
+    {
+      "id": "red",
+      "title": "人民有信仰",
+      "category": "精选",
+      "thumb": "thumbs/red.jpg",
+      "url": "wall_red.webp",
+      "width": 3840,
+      "height": 2162,
+      "size": 101822
+    },
+    {
+      "id": "shun",
+      "title": "顺风顺水顺财神",
+      "category": "精选",
+      "thumb": "thumbs/shun.jpg",
+      "url": "wall_shun.webp",
+      "width": 3840,
+      "height": 2160,
+      "size": 106006
+    },
+    {
+      "id": "sofa",
+      "title": "八骏图",
+      "category": "精选",
+      "thumb": "thumbs/sofa.jpg",
+      "url": "wall_sofa.jpg",
+      "width": 2048,
+      "height": 1233,
+      "size": 231798
+    },
+    {
+      "id": "g3",
+      "title": "图3",
+      "category": "精选",
+      "thumb": "thumbs/g3.jpg",
+      "url": "wall_g3.webp",
+      "width": 2560,
+      "height": 1440,
+      "size": 139606
+    },
+    {
+      "id": "g4",
+      "title": "图4",
+      "category": "精选",
+      "thumb": "thumbs/g4.jpg",
+      "url": "wall_g4.webp",
+      "width": 2560,
+      "height": 1440,
+      "size": 137920
+    },
+    {
+      "id": "g5",
+      "title": "图5",
+      "category": "精选",
+      "thumb": "thumbs/g5.jpg",
+      "url": "wall_g5.webp",
+      "width": 2560,
+      "height": 1440,
+      "size": 319528
+    },
+    {
+      "id": "g8",
+      "title": "图8",
+      "category": "精选",
+      "thumb": "thumbs/g8.jpg",
+      "url": "wall_g8.webp",
+      "width": 3840,
+      "height": 2400,
+      "size": 192758
+    },
+    {
+      "id": "g9",
+      "title": "图9",
+      "category": "精选",
+      "thumb": "thumbs/g9.jpg",
+      "url": "wall_g9.webp",
+      "width": 3840,
+      "height": 2160,
+      "size": 652342
+    },
+    {
+      "id": "g10",
+      "title": "图10",
+      "category": "精选",
+      "thumb": "thumbs/g10.jpg",
+      "url": "wall_g10.webp",
+      "width": 3840,
+      "height": 2085,
+      "size": 142078
+    }
+  ]
+}
