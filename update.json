@@ -1,18 +1,18 @@
 {
-  "tag": "v2.0.336",
-  "version": "2.0.336",
-  "notes": "在线壁纸独立新页面网格选择；应用内更新优先 Cloudflare 清单，下载带大小与 SHA-256 校验；驻车锁屏融合粒子萌宠，设置合并管理。",
+  "tag": "v2.0.339",
+  "version": "2.0.339",
+  "notes": "修歌词壁纸黑底粒子底图跟随桌面壁纸；灵动岛感知未开启不显示提示；应用内更新下载续传镜像；删除腾讯搜索浮层。",
   "desktop": {
-    "name": "自由桌面-v2.0.336.apk",
-    "version": "2.0.336",
-    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.336/-v2.0.336.apk",
-    "size": 70008179,
-    "sha256": "420b806cf3a92973dd6d24d3fb98b0ff6eac07ac4855c65c0e1a9794c8429d89"
+    "name": "自由桌面-v2.0.339.apk",
+    "version": "2.0.339",
+    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.339/-v2.0.339.apk",
+    "size": 70000807,
+    "sha256": "789cb9a6b67d149aff876d99978737c1367f674fe16d8462f7c1d99cb6795ca1"
   },
   "plugin": {
     "name": "自由驾驶感知插件-v1.0.6.apk",
     "version": "1.0.6",
-    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.336/-v1.0.6.apk",
+    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.339/-v1.0.6.apk",
     "size": 44109129,
     "sha256": "d2a6b84ca2b3534825f0e91d25b4918d5cec1ddb090d55027f1709016e7b7692"
   }
