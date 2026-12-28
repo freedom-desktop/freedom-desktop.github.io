@@ -1,19 +1,19 @@
 {
-  "tag": "v2.0.339",
-  "version": "2.0.339",
-  "notes": "修歌词壁纸黑底粒子底图跟随桌面壁纸；灵动岛感知未开启不显示提示；应用内更新下载续传镜像；删除腾讯搜索浮层。",
+  "tag": "v2.0.366",
+  "version": "2.0.366",
+  "notes": "新增6种可交互动态壁纸（歌词环绕/粒子重构）；金缕裙摆；左车右图6卡；Dock温度开空调面板；竖屏优化；删场景样式。",
   "desktop": {
-    "name": "自由桌面-v2.0.339.apk",
-    "version": "2.0.339",
-    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.339/-v2.0.339.apk",
-    "size": 70000807,
-    "sha256": "789cb9a6b67d149aff876d99978737c1367f674fe16d8462f7c1d99cb6795ca1"
+    "name": "自由桌面-v2.0.366.apk",
+    "version": "2.0.366",
+    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.366/-v2.0.366.apk",
+    "size": 70299840,
+    "sha256": "3e5936f26686bc69d186c20d00eef924212dd80f4f0941a867979adb007072be"
   },
   "plugin": {
-    "name": "自由驾驶感知插件-v1.0.6.apk",
-    "version": "1.0.6",
-    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.339/-v1.0.6.apk",
-    "size": 44109129,
-    "sha256": "d2a6b84ca2b3534825f0e91d25b4918d5cec1ddb090d55027f1709016e7b7692"
+    "name": "自由驾驶感知插件-v1.0.7.apk",
+    "version": "1.0.7",
+    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.366/-v1.0.7.apk",
+    "size": 44125513,
+    "sha256": "99785a1e9334c53b4634b4a1ad4223a2afd76fad819fe613b8cc8f6bf85528e4"
   }
 }
