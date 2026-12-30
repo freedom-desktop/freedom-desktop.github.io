@@ -1,18 +1,18 @@
 {
-  "tag": "v2.0.366",
-  "version": "2.0.366",
-  "notes": "新增6种可交互动态壁纸（歌词环绕/粒子重构）；金缕裙摆；左车右图6卡；Dock温度开空调面板；竖屏优化；删场景样式。",
+  "tag": "v2.0.409",
+  "version": "2.0.409",
+  "notes": "新增灵动座舱布局：左栏Dock、地图卡、右上导航信息左滑天气/日期/农历/粒子萌宠、音乐左滑歌词、负一屏小组件自由摆放、应用页按使用频率排序。首屏壁纸桌面/流光卡/灵动座舱，默认壁纸+三分屏，流光跟随壁纸。地图源内置导航/腾讯智驾/高德画中画/任意地图/任意应用/悬浮地图/OSM。GPS仪表、天气城市、浅色跟随、启动优化、封面修复。",
   "desktop": {
-    "name": "自由桌面-v2.0.366.apk",
-    "version": "2.0.366",
-    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.366/-v2.0.366.apk",
-    "size": 70299840,
-    "sha256": "3e5936f26686bc69d186c20d00eef924212dd80f4f0941a867979adb007072be"
+    "name": "自由桌面-v2.0.409.apk",
+    "version": "2.0.409",
+    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.409/-v2.0.409.apk",
+    "size": 70648908,
+    "sha256": "f41b64e3bd9b3080cc5eccd598e264a7f59dddb3e38b277d4e8cc0dd299aa2c1"
   },
   "plugin": {
     "name": "自由驾驶感知插件-v1.0.7.apk",
     "version": "1.0.7",
-    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.366/-v1.0.7.apk",
+    "url": "https://github.com/freedom-desktop/freedom-desktop.github.io/releases/download/v2.0.409/-v1.0.7.apk",
     "size": 44125513,
     "sha256": "99785a1e9334c53b4634b4a1ad4223a2afd76fad819fe613b8cc8f6bf85528e4"
   }
